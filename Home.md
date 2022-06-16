@@ -44,5 +44,5 @@
 
 
 ## Документация
-
+[ТЗ](https://github.com/webitp/mospoly-messanger/blob/main/%D0%A2%D0%97.docx)
 
